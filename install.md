@@ -411,7 +411,7 @@ De la même façon, vous devez activer les services adéquats :
 ```
 systemctl enable --now {vmtoolsd,vmware-vmblock-fuse}.service
 ```
-**Note :** L'installation du pilote `xf86-video-vmware` dans le cas de machines virtuelles n'est désormais plus recommandée, le paquet ayant été retiré des dépôts officiels par ailleurs. Merci à Frédéric Béziès pour avoir noté ce changement !
+**Note :** L'installation du pilote `xf86-video-vmware` dans le cas de machines virtuelles n'est désormais plus recommandée, le paquet ayant été retiré des dépôts officiels par ailleurs. 
 
 **Note :** si vous installez un jour VirtualBox sur une machine réelle je vous renvoie à cette page du wiki francophone : <https://wiki.archlinux.fr/VirtualBox>
 
@@ -510,7 +510,7 @@ III) Installons l'environnement de bureau
 On commence par installer les paquets de GNOME. Gnome Logiciels (alias `gnome-software`) est désormais installé avec le méta-paquet gnome.
 
 ```
-sudo pacman -S gnome gnome-{circle,extra} system-config-printer shotwell rhythmbox pipewire-{alsa,bluetooth}
+sudo pacman -S gnome gnome-{circle,extra} system-config-printer shotwell rhythmbox pipewire-{alsa,pulse}
 ```
 Lorsqu'on demande le fournisseur pour `tesseract`, il faut entrer 40 pour avoir le dictionnaire en français.
 
@@ -562,9 +562,9 @@ Si tout se passe bien, on peut utiliser pour l'activer:
 sudo systemctl enable plasmalogin
 ```
 
-![Plasma 6.8.2](pictures/plasma.png)
+![Plasma 6.8.3](pictures/plasma.png)
 
-*Plasma 6.8.2*
+*Plasma 6.8.3*
 
 #### c) Installons Xfce ou Cinnamon 
 
@@ -585,7 +585,7 @@ La première ligne ici est propre à l'environnement que vous voulez installer.
 Pour installer Xfce, il faut entrer :
 
 ```
-sudo pacman -S xfce4{,-goodies} gvfs xarchiver ffmpegthumbnailer pavucontrol pulseaudio-{alsa,bluetooth} network-manager-applet
+sudo pacman -S xfce4{,-goodies} gvfs xarchiver ffmpegthumbnailer pavucontrol pulseaudio-{alsa,pulse} network-manager-applet
 ```
 
 Et pour Cinnamon :
@@ -622,9 +622,9 @@ sudo systemctl enable lightdm
 
 *Xfce 4.20 en action.*
 
-![Cinnamon 6.6.9](pictures/cinnamon.png)
+![Cinnamon 6.8.4](pictures/cinnamon.png)
 
-*Cinnamon 6.6.9*
+*Cinnamon 6.8.4*
 
 #### d) Installons LXQt
 
@@ -659,9 +659,9 @@ Si tout se passe bien, on peut utiliser :
 sudo systemctl enable sddm
 ```
 
-![LXQt 2.4.0](pictures/lxqt.png)
+![LXQt 2.5.0](pictures/lxqt.png)
 
-*LXQt 2.4.0*
+*LXQt 2.5.0*
 
 Voila, le guide est maintenant fini. Cependant, je n’ai pas abordé l’installation d’un pare-feu. C’est quelque chose de plus technique.
 
